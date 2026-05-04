@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(brew --version)",
+      "Bash(env)",
+      "Bash(curl -s https://api.github.com/repos/cli/cli/releases/latest)",
+      "Bash(python3 -c \"import sys,json; r=json.load\\(sys.stdin\\); assets=[a for a in r['assets'] if 'macOS_amd64' in a['name'] and a['name'].endswith\\('.tar.gz'\\)]; print\\(assets[0]['browser_download_url'] if assets else 'NOT_FOUND'\\)\")",
+      "Bash(python3 -c \"import sys,json; r=json.load\\(sys.stdin\\); [print\\(a['name'], a['browser_download_url']\\) for a in r['assets'] if 'macOS' in a['name'] or 'darwin' in a['name']]\")",
+      "Read(//private/tmp/**)",
+      "Bash(curl -L -o gh.zip \"https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_macOS_arm64.zip\")",
+      "Bash(unzip -q gh.zip)",
+      "Bash(/tmp/gh_2.92.0_macOS_arm64/bin/gh auth *)"
+    ]
+  }
+}
