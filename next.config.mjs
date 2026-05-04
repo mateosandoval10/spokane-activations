@@ -3,10 +3,9 @@ const nextConfig = {
   // Static export for GitHub Pages.
   output: 'export',
 
-  // If you decide NOT to use a custom domain and want the site at
-  // https://mateosandoval10.github.io/spokane-activations/, uncomment these two lines:
-  // basePath: '/spokane-activations',
-  // assetPrefix: '/spokane-activations/',
+  // Site is at https://mateosandoval10.github.io/spokane-activations/
+  basePath: '/spokane-activations',
+  assetPrefix: '/spokane-activations/',
 
   typescript: {
     ignoreBuildErrors: true,
